@@ -1,6 +1,6 @@
 {
-  "base_url": "http://titut.rexypediaa.biz.id:25565",
-  "portManage": "25565",
+  "base_url": "http://titut.rexypediaa.biz.id:25566",
+  "portManage": "25566",
 
   "update": {
     "version": "7.0.2",
@@ -10,7 +10,7 @@
   },
 
   "maintenance": {
-    "is_maintenance": true,
+    "is_maintenance": false,
     "title": "Sedang Perbaikan",
     "message": "Silakan coba beberapa saat lagi, Dikelola oleh @Skylinnenov.",
     "estimated_time": "tunggu perbaikan selesai"
