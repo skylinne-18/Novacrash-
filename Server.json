@@ -1,0 +1,18 @@
+{
+  "base_url": "http://titut.rexypediaa.biz.id:25565",
+  "portManage": "25565",
+
+  "update": {
+    "version": "7.0.2",
+    "build": 12,
+    "apk_url": "https://www.mediafire.com/file/pdz13z2sul0e24a/NOVACRASH+v7.0.2.apk/file",
+    "changelog": "Apk lebih ringan di pakai, stabil."
+  },
+
+  "maintenance": {
+    "is_maintenance": true,
+    "title": "Sedang Perbaikan",
+    "message": "Silakan coba beberapa saat lagi, Dikelola oleh @Skylinnenov.",
+    "estimated_time": "tunggu perbaikan selesai"
+  }
+}
